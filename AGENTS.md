@@ -25,14 +25,11 @@ Aplikasi mobile Flutter untuk praktikum Pemrograman Mobile Lanjutan. Utamakan ko
 * Text: `#OC3B2E`
 
 Warna tambahan:
-
 * Success (status code 200): #6D9773
 * Error (status code 400): #D9534F
-* Warning status code 500): #F4B740
+* Warning (status code 500): #F4B740
 * Info: #4A90E2
 * Divider: #E5ECE8
-
-
 
 Definisikan tema secara terpusat di `main.dart` dan gunakan `Theme.of(context)` pada halaman.
 
